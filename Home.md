@@ -42,17 +42,17 @@ Stop Fusion and any other ethereum client, if they are still running. You can st
 **Windows**
 - Open cmd.exe
 - Navigate to gubiq directory by running `cd %APPDATA%\Fusion\binaries\gubiq` and look for `gubiq.exe`
-- Execute the following command: `gubiq.exe --fast --cache 1024`
+- Execute the following command: `gubiq.exe --cache 1024`
 
 **Linux**
 - Open your terminal of choice
 - Go to `.config/Fusion/binaries/gubiq`
-- Run `./gubiq --fast --cache 1024`
+- Run `./gubiq --cache 1024`
 
 **Mac**
 - Open Terminal.app
 - Run `cd ~/Library/Application\ Support/Fusion/binaries/gubiq`
-- Run `./gubiq --fast --cache 1024`
+- Run `./gubiq --cache 1024`
 
 You can optionally increase the log level by adding `--verbosity 5`.
 
