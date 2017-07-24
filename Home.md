@@ -9,7 +9,6 @@
 - [Fusion is synchronized but is stuck during the last part](#mist-is-synchronized-but-is-stuck-during-the-last-part)
 - [My transaction is not confirmed](#my-transaction-is-not-confirmed)
 - [Account can't be unlocked](#account-cant-be-unlocked)
-- [Unable to import pre-sale wallet](#unable-to-import-presale-wallet)
 - [I send ether to the wallet contract but it doesn't show up](#i-send-ether-to-the-wallet-contract-but-it-doesnt-show-up)
 - [Bind address already in use](#bind-address-already-in-use)
 
@@ -101,10 +100,6 @@ There are multiple causes:
 
 Please have a look at [these recommendations](https://github.com/ubiq/fusion/issues/669).
 In some cases Fusion looses the connection the underlying node and therefore can't unlock the account. To make sure your password is correct, you can [start gubiq manually](#start-the-node-manually) using `gubiq --unlock "0x123456543234565432345.."` and type the password, should it unlock successfully, then you know its Fusion which lost the connection while unlocking.
-
-## Unable to import presale wallet
-
-Due to a bug importing a presale wallet can fail. It is possible to import the presale wallet manually following these instructions: https://github.com/ethereum/go-ethereum/wiki/Managing-your-accounts#importing-your-presale-wallet
 
 ## I send ether to the wallet contract but it doesn't show up
 
